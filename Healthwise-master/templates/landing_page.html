@@ -1,0 +1,55 @@
+<!-- templates/landing_page.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthwise - Your Health Companion</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Healthwise Logo" class="logo">
+            <h1>Welcome to Healthwise</h1>
+            <p>Your health is our priority.</p>
+            <a href="#services" class="btn">Get Started</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Predictive Health Solutions</h2>
+            <p>Utilizing machine learning to provide accurate health predictions.</p>
+            <a href="#services" class="btn">Learn More</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-item">
+                <h3>Diabetes Prediction</h3>
+                <p>Get accurate predictions for diabetes risk based on your health data.</p>
+            </div>
+            <div class="service-item">
+                <h3>Heart Disease Prediction</h3>
+                <p>Utilize our advanced algorithms to assess your heart health.</p>
+            </div>
+            <div class="service-item">
+                <h3>Chronic Disease Management</h3>
+                <p>Manage chronic diseases with personalized insights and recommendations.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Healthwise. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
